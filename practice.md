@@ -1,5 +1,3 @@
-
-
 \# Git Practice Notes
 
 
@@ -57,4 +55,44 @@ The basic workflow includes:
 Git helps developers track changes and collaborate on projects. Branches allow different versions of work to be developed independently.
 
 
+
+\## 4. Common Git Commands
+
+
+
+| Command | Purpose |
+
+|---|---|
+
+| git status | Check the current working tree |
+
+| git branch | List local branches |
+
+| git switch | Switch between branches |
+
+| git add | Stage file changes |
+
+| git commit | Save changes to history |
+
+| git push | Upload commits to GitHub |
+
+| git pull | Download and integrate remote changes |
+
+| git merge | Merge another branch |
+
+
+
+\## 5. Best Practices
+
+
+
+\- Use clear commit messages.
+
+\- Create separate branches for new features.
+
+\- Check changes before committing.
+
+\- Keep commits focused on meaningful updates.
+
+\- Review changes before merging.
 
