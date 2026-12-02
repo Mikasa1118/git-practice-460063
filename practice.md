@@ -86,7 +86,7 @@ Git helps developers track changes and collaborate on projects. Branches allow d
 
 
 
-- Write concise commit messages that describe the purpose of each change.
+\- Use concise and descriptive commit messages. 
 
 \- Create separate branches for new features.
 
